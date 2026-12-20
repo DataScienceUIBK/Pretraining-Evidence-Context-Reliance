@@ -1,0 +1,11 @@
+accelerate
+matplotlib
+numpy
+openai
+openpyxl
+requests
+sentencepiece
+torch
+tqdm
+transformers>=4.57.0
+
