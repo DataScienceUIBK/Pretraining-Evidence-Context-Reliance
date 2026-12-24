@@ -1,6 +1,6 @@
 <div align="center">
 
-# How Pretraining Evidence Relates to LLM Reliance on External Context
+# Knowledge Conflicts and Context Reliance in Large Language Models: Insights from Training Data
 
 **Jamshid Mozafari · Maryam Keshvari · Bhawna Piryani · Zahra Sinaei · Adam Jatowt**
 
